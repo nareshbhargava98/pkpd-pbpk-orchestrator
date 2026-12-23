@@ -1,0 +1,69 @@
+{
+  "name": "generic-adult-pbpk",
+  "description": "Illustrative six-compartment adult PBPK model for a hypothetical small-molecule compound. All parameter values are generic teaching values chosen by the author; they are not measurements of any real drug or any real subject.",
+  "physiology": {
+    "body_weight_kg": 70.0,
+    "renal_function": 1.0
+  },
+  "drug": {
+    "name": "model compound A",
+    "fraction_unbound": 0.1,
+    "absorption_rate_constant_per_h": 1.2,
+    "fraction_absorbed": 0.9,
+    "molecular_weight": 350.0
+  },
+  "central": {
+    "name": "plasma",
+    "volume_l": 3.0,
+    "systemic_clearance_l_per_h": 0.0
+  },
+  "absorption": {
+    "name": "gut_lumen"
+  },
+  "compartments": [
+    {
+      "name": "gut_wall",
+      "volume_l": 0.65,
+      "blood_flow_l_per_h": 60.0,
+      "partition_coefficient": 1.5,
+      "inflow_from": "plasma",
+      "outflow_to": "liver",
+      "receives_absorption": true
+    },
+    {
+      "name": "liver",
+      "volume_l": 1.8,
+      "blood_flow_l_per_h": 24.0,
+      "partition_coefficient": 3.0,
+      "inflow_from": "plasma",
+      "outflow_to": "plasma",
+      "intrinsic_clearance_l_per_h": 600.0
+    },
+    {
+      "name": "kidney",
+      "volume_l": 0.31,
+      "blood_flow_l_per_h": 66.0,
+      "partition_coefficient": 2.0,
+      "inflow_from": "plasma",
+      "outflow_to": "plasma",
+      "renal_clearance_l_per_h": 120.0
+    },
+    {
+      "name": "peripheral",
+      "volume_l": 32.0,
+      "blood_flow_l_per_h": 45.0,
+      "partition_coefficient": 2.5,
+      "inflow_from": "plasma",
+      "outflow_to": "plasma"
+    }
+  ],
+  "pd": {
+    "baseline_effect": 0.0,
+    "maximum_effect": 100.0,
+    "ec50_mg_per_l": 0.8,
+    "hill_coefficient": 1.6,
+    "effect_compartment_ke0_per_h": 0.25,
+    "target_kd_mg_per_l": 0.5,
+    "engagement_threshold": 0.5
+  }
+}

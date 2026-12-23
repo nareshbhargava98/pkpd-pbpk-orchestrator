@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkpd-pbpk-orchestrator"
+version = "0.1.0"
+description = "Configurable multi-compartment PBPK/PK-PD simulation engine with dosing regimens, population variability and sensitivity analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Naresh Vallakati", email = "nareshbhargava98@gmail.com" }]
+keywords = ["pbpk", "pharmacokinetics", "pharmacodynamics", "emax", "population", "ode"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pbpk-run = "pbpk_orchestrator.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nareshbhargava98/pkpd-pbpk-orchestrator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pbpk_orchestrator = ["config/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
