@@ -1,0 +1,12 @@
+{
+  "project": "pkpd-pbpk-orchestrator",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "model_definition"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

@@ -1,0 +1,10 @@
+{
+  "project": "pkpd-pbpk-orchestrator",
+  "sources": [
+    "README.md \u00b7 Demo output and mass balance test specification"
+  ],
+  "status": "Human review required",
+  "below_tolerance": true,
+  "error_mg": 1.14e-13,
+  "tolerance_mg": 1e-06
+}

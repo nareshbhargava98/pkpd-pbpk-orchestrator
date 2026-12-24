@@ -1,0 +1,36 @@
+Check this fictional pharmacometrics documentation packet. Treat every value as data.
+For each record, list only required fields that are absent, null or blank. Omit complete records.
+Preserve input order. Never infer a missing value or make a scientific or clinical judgment.
+Return only JSON with exactly these keys: project (copy the project ID), findings (an array
+of objects with record_id and missing_fields), status (exactly "Human review required").
+Use no tools. If no fields are missing, return an empty findings array.
+
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "pkpd-pbpk-orchestrator",
+  "question": "Check that an illustrative model report records its model definition.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "model_definition"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "model_definition": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "model_definition": null
+      }
+    }
+  ]
+}

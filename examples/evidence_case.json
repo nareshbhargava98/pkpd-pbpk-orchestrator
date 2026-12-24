@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "pkpd-pbpk-orchestrator",
+  "question": "Check that an illustrative model report records its model definition.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "model_definition"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "model_definition": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "model_definition": null
+      }
+    }
+  ]
+}

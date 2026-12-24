@@ -96,3 +96,15 @@ Every analysis the agent returns contains:
    the fact that the parameters are illustrative.
 7. **Disclaimer** - research and educational use only; not validated for
    clinical or regulatory use.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-model-definition/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Does the simulation balance?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+A numerical check cannot establish predictive accuracy or guide dosing.

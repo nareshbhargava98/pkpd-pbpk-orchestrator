@@ -1,0 +1,16 @@
+{
+  "project": "pkpd-pbpk-orchestrator",
+  "domain": "Pharmacometrics",
+  "title": "Does the simulation balance?",
+  "baseline": "Tolerance (mg)",
+  "observed": "Absolute error (mg)",
+  "total": 1e-06,
+  "value": 1.14e-13,
+  "method": "Compare the recorded mass balance error with the repository\u2019s numerical tolerance.",
+  "interpretation": "The reported discrepancy falls below the numerical tolerance. This checks the accounting in one simulation.",
+  "limitation": "A numerical check cannot establish predictive accuracy or guide dosing.",
+  "sources": [
+    "README.md \u00b7 Demo output and mass balance test specification"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

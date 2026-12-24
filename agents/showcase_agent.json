@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "Pharmacometrics record review agent",
+  "project": "pkpd-pbpk-orchestrator",
+  "mode": "deterministic_local",
+  "input": "examples/evidence_case.json",
+  "skill": "skills/evidence-handoff-review.md",
+  "requires_human_review": true
+}

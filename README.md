@@ -1,4 +1,22 @@
-# pkpd-pbpk-orchestrator
+# Pharmacometrics | Does the simulation balance?
+
+Compare the recorded mass balance error with the repository’s numerical tolerance.
+
+[![Tolerance (mg): 1e-06 · Absolute error (mg): 1.14e-13](media/review.gif)](media/showcase.mp4)
+
+**1.14e-13 mg compared with a limit of 1e-06 mg** · Tolerance (mg): 1e-06 · Absolute error (mg): 1.14e-13
+
+The reported discrepancy falls below the numerical tolerance. This checks the accounting in one simulation. A numerical check cannot establish predictive accuracy or guide dosing.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: pkpd-pbpk-orchestrator
+<!-- review-end -->
 
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -358,3 +376,9 @@ nareshbhargava98@gmail.com
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.
